@@ -1,4 +1,7 @@
 # collatz
+
+![GitHub License](https://img.shields.io/github/license/kreier/collatz)
+
 The Collatz Conjecture 3x + 1
 
 Some work with python to find and visualize some paths of the Collatz Conjecture 3x + 1. Inspired by the Veritasium video [The Simplest Math Problem No One Can Solve - Collatz Conjecture](https://www.youtube.com/watch?v=094y1Z2wpJg).
